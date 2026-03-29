@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RENOVA — 暮らしを、もう一度つくる。｜戸建て・マンションリフォーム</title>
+  <meta name="description" content="創業25年、施工実績3,000件以上。一級建築士が全案件を担当する安心のリフォーム会社RENOVA。キッチン・浴室・フルリノベーションまで対応。">
+  <!-- OGP -->
+  <meta property="og:title" content="RENOVA — 暮らしを、もう一度つくる。｜戸建て・マンションリフォーム">
+  <meta property="og:description" content="創業25年、施工実績3,000件以上。一級建築士が全案件を担当する安心のリフォーム会社RENOVA。キッチン・浴室・フルリノベーションまで対応。">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B5E3B'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='18' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading -->
+  <div class="loading" id="loading">
+    <div class="loading__inner">
+      <div class="loading__logo">RENOVA</div>
+      <div class="loading__bar"><div class="loading__bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">RENOVA</a>
+      <nav class="header__nav" id="headerNav">
+        <ul class="header__nav-list">
+          <li><a href="#works" class="header__nav-link">施工事例</a></li>
+          <li><a href="#service" class="header__nav-link">サービス</a></li>
+          <li><a href="#reason" class="header__nav-link">選ばれる理由</a></li>
+          <li><a href="#price" class="header__nav-link">料金</a></li>
+          <li><a href="#voice" class="header__nav-link">お客様の声</a></li>
+          <li><a href="#contact" class="header__nav-link">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a href="tel:0120-000-000" class="header__tel">
+          <svg class="header__tel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <span>0120-000-000</span>
+        </a>
+        <a href="#contact" class="header__cta-btn">無料見積もり</a>
+      </div>
+      <button class="header__burger" id="burger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <div class="hero__image">
+          <div class="placeholder placeholder--hero">
+            <span>リフォーム後の美しい室内</span>
+          </div>
+        </div>
+        <div class="hero__content">
+          <p class="hero__label">REFORM &amp; RENOVATION</p>
+          <h1 class="hero__title">住み慣れた家を、<br>もっと好きになる</h1>
+          <p class="hero__subtitle">築年数を重ねたお住まいに、新しい価値と快適さを。<br>創業25年、施工実績3,000件以上。</p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">無料見積もりはこちら</a>
+            <a href="tel:0120-000-000" class="hero__phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <span>0120-000-000</span>
+              <small>受付 9:00〜18:00（土日祝も対応）</small>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stats-inner">
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="3200">0</span>
+            <span class="hero__stat-unit">件</span>
+            <span class="hero__stat-label">施工実績</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="98.5" data-decimal="1">0</span>
+            <span class="hero__stat-unit">%</span>
+            <span class="hero__stat-label">顧客満足度</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="42">0</span>
+            <span class="hero__stat-unit">%</span>
+            <span class="hero__stat-label">リピート率</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trouble -->
+    <section class="trouble" id="trouble">
+      <div class="container">
+        <div class="trouble__header reveal">
+          <h2 class="trouble__title">このようなお悩みはありませんか？</h2>
+        </div>
+        <ul class="trouble__list reveal">
+          <li class="trouble__item">
+            <span class="trouble__check">&#10003;</span>
+            <span>キッチンが古くて使いにくい</span>
+          </li>
+          <li class="trouble__item">
+            <span class="trouble__check">&#10003;</span>
+            <span>浴室の寒さが気になる</span>
+          </li>
+          <li class="trouble__item">
+            <span class="trouble__check">&#10003;</span>
+            <span>収納が足りない</span>
+          </li>
+          <li class="trouble__item">
+            <span class="trouble__check">&#10003;</span>
+            <span>間取りを変えたい</span>
+          </li>
+          <li class="trouble__item">
+            <span class="trouble__check">&#10003;</span>
+            <span>外壁・屋根の劣化が心配</span>
+          </li>
+          <li class="trouble__item">
+            <span class="trouble__check">&#10003;</span>
+            <span>耐震性が不安</span>
+          </li>
+        </ul>
+        <div class="trouble__cta reveal">
+          <p class="trouble__cta-text">RENOVAなら、すべて解決できます。</p>
+          <a href="#contact" class="btn btn--primary">まずは無料相談</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section class="works" id="works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__en">WORKS</span>
+          <h2 class="section-header__ja">施工事例</h2>
+        </div>
+        <div class="works__grid">
+          <!-- Case 1 -->
+          <div class="works__card reveal">
+            <div class="works__ba">
+              <div class="works__ba-item">
+                <span class="works__ba-label">Before</span>
+                <div class="placeholder placeholder--before"><span>施工前</span></div>
+              </div>
+              <div class="works__ba-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+              <div class="works__ba-item">
+                <span class="works__ba-label works__ba-label--after">After</span>
+                <div class="placeholder placeholder--after"><span>施工後</span></div>
+              </div>
+            </div>
+            <div class="works__card-body">
+              <h3 class="works__card-title">キッチンリフォーム</h3>
+              <p class="works__card-desc">築30年マンション｜対面式キッチンへの変更、収納力アップ</p>
+              <div class="works__card-meta">
+                <span class="works__card-meta-item"><strong>費用</strong>¥1,800,000</span>
+                <span class="works__card-meta-item"><strong>工期</strong>14日</span>
+              </div>
+            </div>
+          </div>
+          <!-- Case 2 -->
+          <div class="works__card reveal">
+            <div class="works__ba">
+              <div class="works__ba-item">
+                <span class="works__ba-label">Before</span>
+                <div class="placeholder placeholder--before"><span>施工前</span></div>
+              </div>
+              <div class="works__ba-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+              <div class="works__ba-item">
+                <span class="works__ba-label works__ba-label--after">After</span>
+                <div class="placeholder placeholder--after"><span>施工後</span></div>
+              </div>
+            </div>
+            <div class="works__card-body">
+              <h3 class="works__card-title">浴室リフォーム</h3>
+              <p class="works__card-desc">築25年戸建て｜ユニットバス交換、浴室暖房乾燥機設置</p>
+              <div class="works__card-meta">
+                <span class="works__card-meta-item"><strong>費用</strong>¥1,200,000</span>
+                <span class="works__card-meta-item"><strong>工期</strong>7日</span>
+              </div>
+            </div>
+          </div>
+          <!-- Case 3 -->
+          <div class="works__card reveal">
+            <div class="works__ba">
+              <div class="works__ba-item">
+                <span class="works__ba-label">Before</span>
+                <div class="placeholder placeholder--before"><span>施工前</span></div>
+              </div>
+              <div class="works__ba-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+              <div class="works__ba-item">
+                <span class="works__ba-label works__ba-label--after">After</span>
+                <div class="placeholder placeholder--after"><span>施工後</span></div>
+              </div>
+            </div>
+            <div class="works__card-body">
+              <h3 class="works__card-title">フルリノベーション</h3>
+              <p class="works__card-desc">築40年マンション｜間取り変更、全面改装、設備一新</p>
+              <div class="works__card-meta">
+                <span class="works__card-meta-item"><strong>費用</strong>¥5,500,000</span>
+                <span class="works__card-meta-item"><strong>工期</strong>45日</span>
+              </div>
+            </div>
+          </div>
+          <!-- Case 4 -->
+          <div class="works__card reveal">
+            <div class="works__ba">
+              <div class="works__ba-item">
+                <span class="works__ba-label">Before</span>
+                <div class="placeholder placeholder--before-v2"><span>施工前</span></div>
+              </div>
+              <div class="works__ba-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+              <div class="works__ba-item">
+                <span class="works__ba-label works__ba-label--after">After</span>
+                <div class="placeholder placeholder--after-v2"><span>施工後</span></div>
+              </div>
+            </div>
+            <div class="works__card-body">
+              <h3 class="works__card-title">トイレリフォーム</h3>
+              <p class="works__card-desc">築20年マンション｜最新節水トイレ導入、内装一新</p>
+              <div class="works__card-meta">
+                <span class="works__card-meta-item"><strong>費用</strong>¥350,000</span>
+                <span class="works__card-meta-item"><strong>工期</strong>3日</span>
+              </div>
+            </div>
+          </div>
+          <!-- Case 5 -->
+          <div class="works__card reveal">
+            <div class="works__ba">
+              <div class="works__ba-item">
+                <span class="works__ba-label">Before</span>
+                <div class="placeholder placeholder--before-v3"><span>施工前</span></div>
+              </div>
+              <div class="works__ba-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+              <div class="works__ba-item">
+                <span class="works__ba-label works__ba-label--after">After</span>
+                <div class="placeholder placeholder--after-v3"><span>施工後</span></div>
+              </div>
+            </div>
+            <div class="works__card-body">
+              <h3 class="works__card-title">リビング内装リフォーム</h3>
+              <p class="works__card-desc">築35年戸建て｜フローリング張替え、壁紙交換、照明計画</p>
+              <div class="works__card-meta">
+                <span class="works__card-meta-item"><strong>費用</strong>¥2,800,000</span>
+                <span class="works__card-meta-item"><strong>工期</strong>21日</span>
+              </div>
+            </div>
+          </div>
+          <!-- Case 6 -->
+          <div class="works__card reveal">
+            <div class="works__ba">
+              <div class="works__ba-item">
+                <span class="works__ba-label">Before</span>
+                <div class="placeholder placeholder--before-v4"><span>施工前</span></div>
+              </div>
+              <div class="works__ba-arrow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+              <div class="works__ba-item">
+                <span class="works__ba-label works__ba-label--after">After</span>
+                <div class="placeholder placeholder--after-v4"><span>施工後</span></div>
+              </div>
+            </div>
+            <div class="works__card-body">
+              <h3 class="works__card-title">外壁塗装</h3>
+              <p class="works__card-desc">築28年戸建て｜高耐久シリコン塗料による外壁全面塗装</p>
+              <div class="works__card-meta">
+                <span class="works__card-meta-item"><strong>費用</strong>¥1,100,000</span>
+                <span class="works__card-meta-item"><strong>工期</strong>10日</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="section-cta reveal">
+          <a href="#contact" class="btn btn--primary">まずは無料相談 &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service -->
+    <section class="service" id="service">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__en">SERVICE</span>
+          <h2 class="section-header__ja">対応サービス</h2>
+        </div>
+        <div class="service__grid">
+          <div class="service__card reveal">
+            <div class="service__icon">
+              <svg viewBox="0 0 64 64" fill="none" stroke="#1B5E3B" stroke-width="2"><rect x="8" y="28" width="48" height="28" rx="2"/><path d="M16 28V20a16 16 0 0132 0v8"/><circle cx="32" cy="42" r="4"/></svg>
+            </div>
+            <h3 class="service__card-title">キッチンリフォーム</h3>
+            <p class="service__card-text">対面式への変更、最新設備への入替え、収納力アップなど。</p>
+          </div>
+          <div class="service__card reveal">
+            <div class="service__icon">
+              <svg viewBox="0 0 64 64" fill="none" stroke="#1B5E3B" stroke-width="2"><rect x="12" y="16" width="40" height="36" rx="4"/><path d="M22 52V40a10 10 0 0120 0v12"/><circle cx="32" cy="30" r="4"/></svg>
+            </div>
+            <h3 class="service__card-title">浴室リフォーム</h3>
+            <p class="service__card-text">ユニットバス交換、浴室暖房乾燥機、バリアフリー化。</p>
+          </div>
+          <div class="service__card reveal">
+            <div class="service__icon">
+              <svg viewBox="0 0 64 64" fill="none" stroke="#1B5E3B" stroke-width="2"><ellipse cx="32" cy="44" rx="18" ry="10"/><path d="M32 8v24"/><path d="M24 16h16"/></svg>
+            </div>
+            <h3 class="service__card-title">トイレリフォーム</h3>
+            <p class="service__card-text">最新節水トイレ、手洗いカウンター設置、内装一新。</p>
+          </div>
+          <div class="service__card reveal">
+            <div class="service__icon">
+              <svg viewBox="0 0 64 64" fill="none" stroke="#1B5E3B" stroke-width="2"><rect x="8" y="20" width="48" height="32" rx="2"/><path d="M8 36h48"/><path d="M24 20v32"/></svg>
+            </div>
+            <h3 class="service__card-title">リビング・内装リフォーム</h3>
+            <p class="service__card-text">フローリング張替え、壁紙交換、間取り変更。</p>
+          </div>
+          <div class="service__card reveal">
+            <div class="service__icon">
+              <svg viewBox="0 0 64 64" fill="none" stroke="#1B5E3B" stroke-width="2"><path d="M8 56V24l24-16 24 16v32"/><path d="M8 56h48"/><rect x="24" y="36" width="16" height="20"/></svg>
+            </div>
+            <h3 class="service__card-title">外壁・屋根塗装</h3>
+            <p class="service__card-text">高耐久塗料による外壁・屋根塗装、防水工事。</p>
+          </div>
+          <div class="service__card reveal">
+            <div class="service__icon">
+              <svg viewBox="0 0 64 64" fill="none" stroke="#1B5E3B" stroke-width="2"><rect x="8" y="12" width="48" height="40" rx="2"/><path d="M8 28h48"/><path d="M32 12v40"/><circle cx="20" cy="20" r="3"/><circle cx="44" cy="20" r="3"/></svg>
+            </div>
+            <h3 class="service__card-title">フルリノベーション</h3>
+            <p class="service__card-text">間取りから設備まで全面改装。新築同様の住まいに。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reason -->
+    <section class="reason" id="reason">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__en">REASON</span>
+          <h2 class="section-header__ja">RENOVAが選ばれる理由</h2>
+        </div>
+        <div class="reason__list">
+          <div class="reason__item reveal">
+            <div class="reason__item-content">
+              <span class="reason__num">01</span>
+              <h3 class="reason__item-title">一級建築士が全案件を担当</h3>
+              <p class="reason__item-text">国家資格を持つ一級建築士が、設計から施工管理まで一貫して担当。専門的な知識に基づいた最適なプランをご提案します。構造上の安全性もしっかり確認するので安心です。</p>
+            </div>
+            <div class="reason__item-image">
+              <div class="placeholder placeholder--reason"><span>一級建築士の打ち合わせ風景</span></div>
+            </div>
+          </div>
+          <div class="reason__item reason__item--reverse reveal">
+            <div class="reason__item-content">
+              <span class="reason__num">02</span>
+              <h3 class="reason__item-title">自社施工だから中間マージンなし</h3>
+              <p class="reason__item-text">下請けに丸投げせず、自社の熟練職人が直接施工。中間マージンをカットすることで、高品質な施工を適正価格でご提供しています。</p>
+            </div>
+            <div class="reason__item-image">
+              <div class="placeholder placeholder--reason"><span>自社職人の施工風景</span></div>
+            </div>
+          </div>
+          <div class="reason__item reveal">
+            <div class="reason__item-content">
+              <span class="reason__num">03</span>
+              <h3 class="reason__item-title">施工後10年保証</h3>
+              <p class="reason__item-text">施工完了後も安心の10年保証。万が一の不具合にも迅速に対応します。定期点検サービスも実施し、長くお住まいを守ります。</p>
+            </div>
+            <div class="reason__item-image">
+              <div class="placeholder placeholder--reason"><span>保証書と安心のイメージ</span></div>
+            </div>
+          </div>
+          <div class="reason__item reason__item--reverse reveal">
+            <div class="reason__item-content">
+              <span class="reason__num">04</span>
+              <h3 class="reason__item-title">近隣への配慮・現場マナーの徹底</h3>
+              <p class="reason__item-text">工事前の近隣ご挨拶、作業時間の厳守、現場の整理整頓を徹底。「工事中もストレスが少なかった」とのお声を多くいただいています。</p>
+            </div>
+            <div class="reason__item-image">
+              <div class="placeholder placeholder--reason"><span>整理された現場の様子</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="section-cta reveal">
+          <a href="#contact" class="btn btn--primary">まずは無料相談 &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flow -->
+    <section class="flow" id="flow">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__en">FLOW</span>
+          <h2 class="section-header__ja">ご依頼の流れ</h2>
+        </div>
+        <div class="flow__steps reveal">
+          <div class="flow__step">
+            <div class="flow__step-num">STEP 1</div>
+            <div class="flow__step-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="#1B5E3B" stroke-width="1.5"><path d="M6 34V10l14-6 14 6v24"/><rect x="15" y="20" width="10" height="14"/></svg>
+            </div>
+            <h4 class="flow__step-title">お問い合わせ</h4>
+            <p class="flow__step-text">お電話・WEBフォームからお気軽にご連絡ください。</p>
+          </div>
+          <div class="flow__arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D4A24E" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="flow__step">
+            <div class="flow__step-num">STEP 2</div>
+            <div class="flow__step-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="#1B5E3B" stroke-width="1.5"><circle cx="20" cy="16" r="8"/><path d="M8 34c0-6.627 5.373-12 12-12s12 5.373 12 12"/></svg>
+            </div>
+            <h4 class="flow__step-title">現地調査（無料）</h4>
+            <p class="flow__step-text">専門スタッフがお住まいを調査。ご要望を丁寧にヒアリング。</p>
+          </div>
+          <div class="flow__arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D4A24E" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="flow__step">
+            <div class="flow__step-num">STEP 3</div>
+            <div class="flow__step-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="#1B5E3B" stroke-width="1.5"><rect x="6" y="6" width="28" height="28" rx="2"/><path d="M6 14h28"/><path d="M14 6v28"/></svg>
+            </div>
+            <h4 class="flow__step-title">プラン提案・お見積もり</h4>
+            <p class="flow__step-text">最適なプランと詳細なお見積りをご提示します。</p>
+          </div>
+          <div class="flow__arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D4A24E" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="flow__step">
+            <div class="flow__step-num">STEP 4</div>
+            <div class="flow__step-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="#1B5E3B" stroke-width="1.5"><path d="M10 20l6 6 14-14"/><rect x="4" y="4" width="32" height="32" rx="4"/></svg>
+            </div>
+            <h4 class="flow__step-title">ご契約</h4>
+            <p class="flow__step-text">内容にご納得いただけましたらご契約となります。</p>
+          </div>
+          <div class="flow__arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D4A24E" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="flow__step">
+            <div class="flow__step-num">STEP 5</div>
+            <div class="flow__step-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="#1B5E3B" stroke-width="1.5"><path d="M8 36V16l12-10 12 10v20"/><rect x="16" y="24" width="8" height="12"/></svg>
+            </div>
+            <h4 class="flow__step-title">施工開始</h4>
+            <p class="flow__step-text">近隣ご挨拶後、丁寧に施工を進めます。</p>
+          </div>
+          <div class="flow__arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D4A24E" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="flow__step">
+            <div class="flow__step-num">STEP 6</div>
+            <div class="flow__step-icon">
+              <svg viewBox="0 0 40 40" fill="none" stroke="#1B5E3B" stroke-width="1.5"><path d="M20 4l4 8h8l-6 5 2 8-8-4-8 4 2-8-6-5h8z"/></svg>
+            </div>
+            <h4 class="flow__step-title">完成・お引き渡し</h4>
+            <p class="flow__step-text">最終確認後、お引き渡し。10年保証スタート。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Price -->
+    <section class="price" id="price">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__en">PRICE</span>
+          <h2 class="section-header__ja">料金の目安</h2>
+        </div>
+        <div class="price__table-wrap reveal">
+          <table class="price__table">
+            <thead>
+              <tr>
+                <th>施工内容</th>
+                <th>料金の目安（税込）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>キッチンリフォーム</td><td>80万〜200万円</td></tr>
+              <tr><td>浴室リフォーム</td><td>60万〜150万円</td></tr>
+              <tr><td>トイレリフォーム</td><td>20万〜50万円</td></tr>
+              <tr><td>リビング・内装リフォーム</td><td>50万〜300万円</td></tr>
+              <tr><td>外壁・屋根塗装</td><td>80万〜150万円</td></tr>
+              <tr><td>フルリノベーション</td><td>300万〜1,000万円</td></tr>
+            </tbody>
+          </table>
+          <p class="price__note">※上記は目安です。現地調査後に正確なお見積りをお出しします。お見積りは無料です。</p>
+        </div>
+        <div class="section-cta reveal">
+          <a href="#contact" class="btn btn--primary">まずは無料相談 &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section class="support" id="support">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__en">SUPPORT</span>
+          <h2 class="section-header__ja">補助金・ローンのご案内</h2>
+        </div>
+        <div class="support__grid">
+          <div class="support__card reveal">
+            <div class="support__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="#1B5E3B" stroke-width="2"><circle cx="24" cy="24" r="20"/><path d="M24 12v24"/><path d="M16 20h16"/><path d="M18 28h12"/></svg>
+            </div>
+            <h3 class="support__card-title">リフォーム補助金</h3>
+            <p class="support__card-amount">最大<strong>30万円</strong></p>
+            <p class="support__card-text">国や自治体のリフォーム補助金制度の申請をサポート。対象工事や条件など、お気軽にご相談ください。</p>
+          </div>
+          <div class="support__card reveal">
+            <div class="support__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="#1B5E3B" stroke-width="2"><rect x="6" y="10" width="36" height="28" rx="3"/><path d="M6 20h36"/><path d="M14 30h8"/></svg>
+            </div>
+            <h3 class="support__card-title">住宅ローン減税</h3>
+            <p class="support__card-amount">所得税から<strong>控除</strong></p>
+            <p class="support__card-text">一定の要件を満たすリフォームは住宅ローン減税の対象に。税負担の軽減をお手伝いします。</p>
+          </div>
+          <div class="support__card reveal">
+            <div class="support__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="#1B5E3B" stroke-width="2"><path d="M8 38V18l16-10 16 10v20"/><rect x="18" y="26" width="12" height="12"/><path d="M24 26v12"/></svg>
+            </div>
+            <h3 class="support__card-title">リフォームローン</h3>
+            <p class="support__card-amount">月々<strong>5,000円</strong>〜</p>
+            <p class="support__card-text">提携金融機関のリフォームローンをご案内。無理のない返済プランをご一緒に考えます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voice -->
+    <section class="voice" id="voice">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__en">VOICE</span>
+          <h2 class="section-header__ja">お客様の声</h2>
+        </div>
+        <div class="voice__grid">
+          <div class="voice__card reveal">
+            <div class="voice__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="voice__text">「古くて暗かったキッチンが見違えるほど明るくなりました。対面式にしたおかげで、料理中も家族との会話が楽しめます。担当の方が親身に相談に乗ってくれて安心でした。」</p>
+            <div class="voice__author">
+              <div class="voice__avatar placeholder placeholder--avatar"><span>写真</span></div>
+              <div class="voice__info">
+                <span class="voice__name">S様ご夫婦（50代）</span>
+                <span class="voice__detail">さいたま市｜キッチンリフォーム</span>
+              </div>
+            </div>
+          </div>
+          <div class="voice__card reveal">
+            <div class="voice__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="voice__text">「冬場の浴室が本当に寒くて悩んでいましたが、リフォーム後は暖房乾燥機のおかげで快適です。工事も丁寧で、予定通りの工期で仕上げていただきました。」</p>
+            <div class="voice__author">
+              <div class="voice__avatar placeholder placeholder--avatar"><span>写真</span></div>
+              <div class="voice__info">
+                <span class="voice__name">K様（40代女性）</span>
+                <span class="voice__detail">川越市｜浴室リフォーム</span>
+              </div>
+            </div>
+          </div>
+          <div class="voice__card reveal">
+            <div class="voice__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="voice__text">「築40年のマンションをフルリノベーション。新築のような仕上がりに大変満足しています。近隣への配慮もしっかりしていて、ご近所からもお褒めの言葉をいただきました。」</p>
+            <div class="voice__author">
+              <div class="voice__avatar placeholder placeholder--avatar"><span>写真</span></div>
+              <div class="voice__info">
+                <span class="voice__name">T様（60代男性）</span>
+                <span class="voice__detail">所沢市｜フルリノベーション</span>
+              </div>
+            </div>
+          </div>
+          <div class="voice__card reveal">
+            <div class="voice__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="voice__text">「トイレが新しくなって、毎日の生活が快適になりました。工事も1日で終わり、負担が少なかったです。見積もりの説明も丁寧で、安心してお任せできました。」</p>
+            <div class="voice__author">
+              <div class="voice__avatar placeholder placeholder--avatar"><span>写真</span></div>
+              <div class="voice__info">
+                <span class="voice__name">M様ご夫婦（30代）</span>
+                <span class="voice__detail">川口市｜トイレリフォーム</span>
+              </div>
+            </div>
+          </div>
+          <div class="voice__card reveal">
+            <div class="voice__stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <p class="voice__text">「外壁の色褪せが気になっていましたが、塗装後は新築のような見た目に。工期が少し延びましたが、仕上がりには大変満足しています。アフターフォローも丁寧でした。」</p>
+            <div class="voice__author">
+              <div class="voice__avatar placeholder placeholder--avatar"><span>写真</span></div>
+              <div class="voice__info">
+                <span class="voice__name">Y様（50代女性）</span>
+                <span class="voice__detail">春日部市｜外壁塗装</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__en">FAQ</span>
+          <h2 class="section-header__ja">よくあるご質問</h2>
+        </div>
+        <div class="faq__list reveal">
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>見積もりは無料ですか？</span>
+              <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq__answer">
+              <p>はい、お見積りは完全無料です。現地調査も無料で行っておりますので、お気軽にお問い合わせください。お見積り後のキャンセルも一切費用はかかりません。</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>工事中は住みながらできますか？</span>
+              <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq__answer">
+              <p>部分的なリフォームの場合、お住まいになりながらの工事が可能です。フルリノベーションなど大規模な場合は仮住まいが必要なケースもございます。事前に詳しくご説明いたします。</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>ローンは使えますか？</span>
+              <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq__answer">
+              <p>はい、リフォームローンをご利用いただけます。提携金融機関のご紹介も可能です。月々のお支払い額のシミュレーションもお気軽にご相談ください。</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>工期はどれくらいですか？</span>
+              <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq__answer">
+              <p>施工内容によって異なりますが、トイレは1〜3日、キッチンは約2週間、浴室は約1週間、フルリノベーションは1〜2ヶ月が目安です。詳細はお見積り時にお伝えいたします。</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              <span>近隣への挨拶は対応してくれますか？</span>
+              <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq__answer">
+              <p>はい、工事着工前に弊社スタッフが近隣の方へご挨拶に伺います。工事内容・期間のご説明、粗品のお渡しなど、しっかり対応いたしますのでご安心ください。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Area -->
+    <section class="area" id="area">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__en">SERVICE AREA</span>
+          <h2 class="section-header__ja">対応エリア</h2>
+        </div>
+        <p class="area__lead reveal">埼玉県を中心に、以下のエリアで施工を承っております。</p>
+        <div class="area__grid reveal">
+          <div class="area__item">さいたま市</div>
+          <div class="area__item">川越市</div>
+          <div class="area__item">所沢市</div>
+          <div class="area__item">越谷市</div>
+          <div class="area__item">川口市</div>
+          <div class="area__item">春日部市</div>
+          <div class="area__item">熊谷市</div>
+        </div>
+        <p class="area__note reveal">※上記以外のエリアも対応可能な場合がございます。お気軽にお問い合わせください。</p>
+      </div>
+    </section>
+
+    <!-- Company -->
+    <section class="company" id="company">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__en">COMPANY</span>
+          <h2 class="section-header__ja">会社概要</h2>
+        </div>
+        <div class="company__table-wrap reveal">
+          <table class="company__table">
+            <tbody>
+              <tr><th>会社名</th><td>株式会社RENOVA</td></tr>
+              <tr><th>代表者</th><td>代表取締役 山田 太郎</td></tr>
+              <tr><th>所在地</th><td>〒330-0000 埼玉県さいたま市大宮区〇〇町1-2-3 RENOVAビル</td></tr>
+              <tr><th>設立</th><td>2001年4月</td></tr>
+              <tr><th>資格</th><td>一級建築士事務所登録 / 建設業許可（般-00）第00000号</td></tr>
+              <tr><th>加盟団体</th><td>（一社）日本住宅リフォーム産業協会 / （一社）住宅リフォーム推進協議会</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA + Contact -->
+    <section class="contact" id="contact">
+      <div class="contact__cta">
+        <div class="container">
+          <div class="contact__cta-inner reveal">
+            <h2 class="contact__cta-title">まずは無料見積もりから</h2>
+            <p class="contact__cta-text">リフォームのことなら何でもお気軽にご相談ください。<br>経験豊富なスタッフが丁寧にお応えします。</p>
+            <div class="contact__cta-actions">
+              <a href="tel:0120-000-000" class="contact__tel-block">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                <div>
+                  <span class="contact__tel-num">0120-000-000</span>
+                  <small>受付 9:00〜18:00（土日祝も対応）</small>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact__form-section">
+        <div class="container">
+          <div class="contact__form-wrap reveal">
+            <h3 class="contact__form-title">WEBからのお問い合わせ</h3>
+            <form class="contact__form" id="contactForm" novalidate>
+              <div class="contact__form-row">
+                <div class="contact__form-group">
+                  <label class="contact__label" for="contact-name">お名前 <span class="contact__required">必須</span></label>
+                  <input type="text" class="contact__input" id="contact-name" placeholder="山田 太郎" required>
+                  <p class="contact__error" id="contact-name-error"></p>
+                </div>
+                <div class="contact__form-group">
+                  <label class="contact__label" for="contact-tel">電話番号 <span class="contact__required">必須</span></label>
+                  <input type="tel" class="contact__input" id="contact-tel" placeholder="090-0000-0000" required>
+                  <p class="contact__error" id="contact-tel-error"></p>
+                </div>
+              </div>
+              <div class="contact__form-row">
+                <div class="contact__form-group">
+                  <label class="contact__label" for="contact-email">メールアドレス <span class="contact__required">必須</span></label>
+                  <input type="email" class="contact__input" id="contact-email" placeholder="example@email.com" required>
+                  <p class="contact__error" id="contact-email-error"></p>
+                </div>
+                <div class="contact__form-group">
+                  <label class="contact__label" for="contact-address">ご住所</label>
+                  <input type="text" class="contact__input" id="contact-address" placeholder="埼玉県さいたま市...">
+                </div>
+              </div>
+              <div class="contact__form-group">
+                <label class="contact__label" for="contact-reform">ご検討中のリフォーム <span class="contact__required">必須</span></label>
+                <select class="contact__input contact__select" id="contact-reform" required>
+                  <option value="">選択してください</option>
+                  <option>キッチンリフォーム</option>
+                  <option>浴室リフォーム</option>
+                  <option>トイレリフォーム</option>
+                  <option>リビング・内装リフォーム</option>
+                  <option>外壁・屋根塗装</option>
+                  <option>フルリノベーション</option>
+                  <option>その他</option>
+                </select>
+                <p class="contact__error" id="contact-reform-error"></p>
+              </div>
+              <div class="contact__form-group">
+                <label class="contact__label" for="contact-message">ご相談内容</label>
+                <textarea class="contact__input contact__textarea" id="contact-message" rows="5" placeholder="ご要望やご質問をご自由にお書きください。"></textarea>
+              </div>
+              <div class="contact__form-group contact__privacy">
+                <label class="contact__privacy-label" for="contact-privacy">
+                  <input type="checkbox" id="contact-privacy" required>
+                  <span>プライバシーポリシーに同意する</span>
+                </label>
+                <p class="contact__error" id="contact-privacy-error"></p>
+              </div>
+              <div class="contact__form-submit">
+                <button type="submit" class="btn btn--primary btn--large">無料見積もりを依頼する</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+      <div class="modal__overlay"></div>
+      <div class="modal__content">
+        <div class="modal__icon">&#10003;</div>
+        <h3 class="modal__title">送信が完了しました</h3>
+        <p class="modal__text">お問い合わせありがとうございます。<br>担当者より折り返しご連絡いたします。</p>
+        <button class="btn btn--primary modal__close-btn" id="modalCloseBtn">閉じる</button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Mobile Fixed CTA Bar -->
+  <div class="mobile-cta" id="mobileCta">
+    <a href="tel:0120-000-000" class="mobile-cta__btn mobile-cta__btn--tel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>電話で相談</span>
+    </a>
+    <a href="#contact" class="mobile-cta__btn mobile-cta__btn--form">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <span>無料見積り</span>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">RENOVA</a>
+          <p class="footer__tagline">暮らしを、もう一度つくる。</p>
+          <p class="footer__address">〒330-0000 埼玉県さいたま市大宮区〇〇町1-2-3<br>TEL: 0120-000-000</p>
+        </div>
+        <div class="footer__links">
+          <div class="footer__links-col">
+            <h4 class="footer__links-title">サービス</h4>
+            <ul>
+              <li><a href="#service">キッチンリフォーム</a></li>
+              <li><a href="#service">浴室リフォーム</a></li>
+              <li><a href="#service">トイレリフォーム</a></li>
+              <li><a href="#service">フルリノベーション</a></li>
+            </ul>
+          </div>
+          <div class="footer__links-col">
+            <h4 class="footer__links-title">会社情報</h4>
+            <ul>
+              <li><a href="#works">施工事例</a></li>
+              <li><a href="#voice">お客様の声</a></li>
+              <li><a href="#company">会社概要</a></li>
+              <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 RENOVA Inc. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
